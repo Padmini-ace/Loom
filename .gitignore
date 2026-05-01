@@ -1,0 +1,11 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+diagnostic_logs.db
+diagnostic_logs.json
+diagnostics/uptime_memory

@@ -1,0 +1,6 @@
+{
+  "name": "Legacy Diagnostic Suite",
+  "description": "High-performance infrastructure diagnostic environment bridging legacy C++/Perl telemetry with modern AI-driven cloud intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["diagnostics", "cross-platform", "legacy-support"]
+}
